@@ -65,5 +65,8 @@ Once this task is part of your asset build step and you serve the folder with `p
 <link rel="stylesheet" type="text/css" href="pui.css"/>
 ```
 
+### CSS Packaging Beyond Pivotal UI
+
+We are currently using this packaging story in [xray](http://xray.cfapps.io/) and it is quite convenient. We can update, add, or remove individual components and it is just as easy as maintaining our JavaScript dependencies (React, Babel, Lodash, ...). There is nothing in Dr Frankenstyle that is unique to Pivotal UI. The only non-standard interaction is the use of the `style` key in the package.json (the `style` keyword is used in the same way by rework-npm). Any CSS libraries with nested dependencies should be able to offer the same work flow.
 
 
