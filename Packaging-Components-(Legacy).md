@@ -1,4 +1,9 @@
-# Packaging Pivotal UI
+# (LEGACY) Packaging Pivotal UI
+
+These are legacy instructions. We're keeping them around because they document the motivation for our packaging strategy. Please refer to our [getting started](https://github.com/pivotal-cf/pivotal-ui/blob/master/README.md#using-pivotal-ui-on-your-project-with-react) documentation for more up-to-date instructions on using our module system.
+
+
+***
 
 [Pivotal UI](styleguide.pivotal.io) is a component library for [Pivotal](http://pivotal.io/) applications. It is built on [Bootstrap](http://getbootstrap.com/) and has many more components than any single app would need. You can include the entire library if you want, but the unused components increase the size of your assets and add opportunities for namespace collisions and unexpected behavior. Ideally, you would like to get only the components you want
 
