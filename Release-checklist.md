@@ -8,4 +8,5 @@ Copy this checklist to a new tracker story:
 - [ ] CI should publish on npm
 - [ ] Once the release has been published, cut a branch (e.g. v9) for PUI and PUI styleguide
 - [ ] Create a new pipeline for the new (.e.g. v9) branch
-- [ ] Send a release email to teams that use PUI (e.g. metrics, pivnet, uaa, toolsmiths)`
+- [ ] Send a release email to teams that use PUI (e.g. metrics, pivnet, uaa, toolsmiths)
+- [ ] Update the UpgradeGuide to list out the next release's goals
