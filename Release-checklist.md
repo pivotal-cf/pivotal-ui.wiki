@@ -1,5 +1,6 @@
 Copy this checklist to a new tracker story:
 
+- [ ] Update the changelog with the changes for the new release
 - [ ] Update the styleguide with an upgrade guide
 - [ ] Archive and make previous styleguide a static resource for the new version's styleguide
 - [ ] Verify that the styleguide looks okay in IE11/Edge
