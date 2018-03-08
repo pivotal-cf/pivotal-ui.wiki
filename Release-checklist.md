@@ -9,4 +9,4 @@ Copy this checklist to a new tracker story:
 - [ ] Create a new pipeline for the new (.e.g. v9) branch
 - [ ] Run the CI job to tag the new version in GitHub, CI should publish on npm
 - [ ] Publish the styleguide to styleguide.pivotal.io
-- [ ] Send a release email to cf-eng
+- [ ] Send a release email to cf-eng and cf-design (email the pui mailing list once we make it)
