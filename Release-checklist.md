@@ -5,9 +5,10 @@ Copy this checklist to a new tracker story:
 - [ ] Update the styleguide with an upgrade guide
 - [ ] Make sure the version number is what you expect it to be in `package.json`
 - [ ] Update the changelog with the changes for the new release
-- [ ] Archive and make previous styleguide a static resource for the new version's styleguide
+- [ ] Add a link to the previous version of the styleguide on the `/versions` page.
 - [ ] Cut a branch (e.g. v9) for PUI and PUI styleguide
 - [ ] Create a new pipeline for the new (.e.g. v9) branch
-- [ ] Run the CI job to tag the new version in GitHub, CI should publish on npm
+- [ ] Run the CI job to tag the new version in GitHub
+- [ ] Publish to npm from the command line
 - [ ] Publish the styleguide to styleguide.pivotal.io
 - [ ] Send a release email to cf-eng and cf-design (email the pui mailing list once we make it)
