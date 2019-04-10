@@ -11,4 +11,4 @@ Copy this checklist to a new tracker story:
 - [ ] Run the CI job to tag the new version in GitHub
 - [ ] Publish to npm from the command line (`pivotal-ui-ci/publish.sh`)
 - [ ] Publish the styleguide to styleguide.pivotal.io
-- [ ] Send a release email to cf-eng and cf-design (email the pui mailing list once we make it)
+- [ ] Send a release email to rd-all and rd-design (email the pui mailing list once we make it)
