@@ -12,3 +12,25 @@ Copy this checklist to a new tracker story:
 - [ ] Publish to npm from the command line (`pivotal-ui-ci/publish.sh`)
 - [ ] Publish the styleguide to styleguide.pivotal.io
 - [ ] Send a release email to rd-all and rd-design (email the pui mailing list once we make it)
+
+Sample release email:
+
+----
+
+Hi everyone,
+
+**Pivotal UI v18.0.0 has been released!**
+
+This release contains a new color palette, improved button focus states, and more accessible alerts. We have also redesigned our styleguide.
+
+Please check out the [upgrade guide](https://styleguide.pivotal.io/about/upgrade-guide/) for more information on what's new, and feel free to reach out if you have any questions!
+
+**Resources:**
+- Documentation and upgrade guide: [styleguide](https://styleguide.pivotal.io/) 
+- Pivotal Slack channel: [#pivotal-ui](https://pivotal.slack.com/messages/C055JEPQQ/)
+- NPM package: [pivotal-ui](https://www.npmjs.com/package/pivotal-ui)
+- GitHub repo: [pivotal-cf/pivotal-ui](https://github.com/pivotal-cf/pivotal-ui)
+
+Thanks!
+
+- Pivotal UI team
