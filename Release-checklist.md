@@ -20,7 +20,7 @@ Patch/Minor Release:
 - [ ] Verify that the new PUI looks good in Apps Manager (point Apps Manager to local PUI in `package.json`)
 - [ ] Make sure the version number is what you expect it to be in `package.json`
 - [ ] Run the CI job to tag the new version in GitHub
-- [ ] Git pull to get the new tag then update the changelog with the changes for the new release by running the `update-changelog` script
+- [ ] Git pull to get the new tag then update the changelog with the changes for the new release by running the `update-changelog.sh` script
 - [ ] Publish to npm from the command line (`pivotal-ui-ci/publish.sh`)
 - [ ] Publish the styleguide to styleguide.pivotal.io
 
