@@ -15,7 +15,7 @@ Major Release:
 - [ ] Publish the styleguide to styleguide.pivotal.io
 - [ ] Send a release email to rd-all and rd-design (email the pui mailing list once we make it)
 
-Patch Release:
+Patch/Minor Release:
 
 - [ ] Verify that the new PUI looks good in Apps Manager (point Apps Manager to local PUI in `package.json`)
 - [ ] Make sure the version number is what you expect it to be in `package.json`
