@@ -11,7 +11,7 @@ Major Release:
 - [ ] Create a new pipeline for the new (.e.g. v9) branch
 - [ ] Run the CI job to tag the new version in GitHub
 - [ ] Git pull to get the new tag then update the changelog with the changes for the new release by running the `update-changelog.sh` script
-- [ ] Publish to npm from the command line (`pivotal-ui-ci/publish.sh`)
+- [ ] Publish to npm from the command line (`pivotal-ui-ci/publish.sh`). You will need to get the NPM OTP from Sarah's phone.
 - [ ] Publish the styleguide to styleguide.pivotal.io
 - [ ] Send a release email to rd-all and rd-design (email the pui mailing list once we make it)
 
