@@ -5,7 +5,7 @@ Major Release:
 - [ ] Verify that the styleguide looks okay in IE11/Edge
 - [ ] Verify that the new PUI looks good in Apps Manager (point Apps Manager to local PUI in `package.json`)
 - [ ] Update the styleguide with an upgrade guide
-- [ ] Make sure the version number is what you expect it to be in `package.json`
+- [ ] Make sure the version number is what you expect it to be in `package.json` (Should be the version you're going to release)
 - [ ] Add a link to the previous version of the styleguide on the `/versions` page.
 - [ ] Cut a branch (e.g. v9) for PUI and PUI styleguide
 - [ ] Create a new pipeline for the new (.e.g. v9) branch
@@ -18,7 +18,7 @@ Major Release:
 Patch/Minor Release:
 
 - [ ] Verify that the new PUI looks good in Apps Manager (point Apps Manager to local PUI in `package.json`)
-- [ ] Make sure the version number is what you expect it to be in `package.json`
+- [ ] Make sure the version number is what you expect it to be in `package.json` (Should be the version you're going to release)
 - [ ] Run the CI job to tag the new version in GitHub
 - [ ] Git pull to get the new tag then update the changelog with the changes for the new release by running the `update-changelog.sh` script
 - [ ] Publish to npm from the command line (`pivotal-ui-ci/publish.sh`). You will need to get the NPM OTP from Sarah's phone.
