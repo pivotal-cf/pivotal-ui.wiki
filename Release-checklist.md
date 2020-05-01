@@ -4,6 +4,11 @@ Major Release:
 
 - [ ] Verify that the styleguide looks okay in IE11/Edge
 - [ ] Verify that the new PUI looks good in Apps Manager (point Apps Manager to local PUI in `package.json`)
+  - ```diff
+    + "pivotal-ui": "file:../pivotal-ui/dist",
+    - "pivotal-ui": "^19.2.3", 
+    ```
+  - Don't forget to run gulp build to pack the webs into the dist folder
 - [ ] Update the styleguide with an upgrade guide
 - [ ] Make sure the version number is what you expect it to be in `package.json` (Should be the version you're going to release)
 - [ ] Add a link to the previous version of the styleguide on the `/versions` page.
