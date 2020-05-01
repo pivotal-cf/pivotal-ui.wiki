@@ -53,3 +53,7 @@ git push -u origin fix-typo-in-buttons-docs
 7. Soon, someone from the Pivotal UI team will review the pull request and either accept the changes or discuss next steps.
 
 Once the pull request is accepted, the change will go through our pipeline. Next time we deploy the styleguide to production, your change will be visible at [styleguide.pivotal.io](https://styleguide.pivotal.io/).
+
+## Running Units
+We use jest to run the unit tests. 
+  - Be aware that the font validator test only works if python2 is your "python" executable.
