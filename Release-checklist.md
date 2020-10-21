@@ -26,7 +26,7 @@ Patch/Minor Release:
 - [ ] Make sure the version number is what you expect it to be in `package.json` (Should be the version you're going to release)
 - [ ] Run the CI job to tag the new version in GitHub
 - [ ] Git pull to get the new tag then update the changelog with the changes for the new release by running the `update-changelog.sh` script
-- [ ] Publish to npm from the command line (`pivotal-ui-ci/publish.sh`). You will need to get the NPM OTP from Sarah's phone.
+- [ ] Publish to npm from the command line (`pivotal-ui-ci/publish.sh`). You will need to work with the current anchor so they can do the multi-factor authentication.
 
 Sample release email:
 
